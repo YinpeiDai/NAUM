@@ -1,3 +1,5 @@
+
+
 # Natural speech Automated Utility for Mental health (NAUM)
 This is the code for EMNLP 2018 paper:  
 ```
@@ -105,8 +107,9 @@ And then by using:
 ```
 $ python run.py --parsing=labelled_data
 ```
-we can  get the cleaned labelled data file:
+we can  get the cleaned labelled data file and a data information file:
  * NAUM_labelled_data.json
+ * data_info.txt
 
 All the data files are saved automatically in  `NAUM/Data/` dir. All the intermediate results and models generated in the following steps will be saved in the 	`save_dir` set in the `config.ini` file.
 
@@ -198,6 +201,3 @@ Final F1 scores reported in paper are calculated by averaging 10-fold cross vali
 by 5 seeds . Final predictions for each labelled data are calculated by majority voting (we only use oversampling ratio 1:1 results to predict). 
 
 ___Note: If you find any bugs, please contact dyp16@mails.tsinghua.edu.cn. Thank you !___
-
-
-
